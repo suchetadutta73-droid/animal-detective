@@ -1,6 +1,8 @@
-# animal-detective
-Animal Detective   
+#About The Course
+Code in Place X is an introduction to programming course from Stanford University. The course is taught in the Python programming language and covers conditionals and loops, numbers and randomness, lists, functions, dictionaries, and basic strings and prompting and LLMs.
+To complete this course, students must program a solution to each assignment in the assignment units and be able to work through their thinking to solve an unseen modification (a "twist")to one of the assignments that week in real-time.
 
+##Animal Detective   
 Ever wondered how good your detective skills are when it comes to the animal kingdom?
 
 Animal Detective is a Python-based wildlife guessing game where you step into the shoes of a detective. A mystery animal is randomly selected, clues are revealed, and your task is to figure out which animal is hiding behind them before you run out of attempts!
@@ -14,7 +16,7 @@ The current version features five animals:
 🐘 Elephant
 🐧 Penguin
 
-🎮 What's Inside?
+###🎮 What's Inside?
 
 ○ Three difficulty levels: Easy, Medium, and Hard
 ○ Random animal selection
@@ -23,11 +25,11 @@ The current version features five animals:
 ○ Interesting animal facts, including habitat and diet
 ○ Guess history to look back at your attempts
 
-💻 Built With
+####💻 Built With
 
 Python 3
 
-Concepts I Explored
+#####Concepts I Explored
 
 While developing this project, I applied concepts I explored during Stanford Code in Place X, including:
 
@@ -45,22 +47,22 @@ While developing this project, I applied concepts I explored during Stanford Cod
 
 These concepts helped me organise animal information, generate random challenges, manage guesses, reveal clues, and keep track of the game.
 
-🚀 How to Run
+######🚀 How to Run
 
-Requirements: Python 3.x
-
+Requirements: [Python 3.x](https://www.python.org/)
 To run the game locally:
 Clone or download this repository.
 Open the project folder in your terminal.
-Run the following command:
 
-python main.py
+#######Run the following command:
 
-🌱 About This Project
+`python main.py`
+
+########🌱 About This Project
 
  My project for Stanford Code in Place X is called ‘Animal Detective’.
-
-Whilst I have a background in Life Sciences I am now trying to engage with and understand computer programming and how it can also be applied to Life Science. Therefore, as I am new to Python, I wanted to apply my knowledge and develop my own item.
+ 
+Coming from a life sciences background, I am now exploring computer programming and how it can be applied alongside the knowledge I have acquired in life sciences. As a beginner in Python, I wanted to put my newly learned concepts into practice by developing  my own item.
 I was able to use this project to investigate computer programming further. It also allowed me to utilise my problem solving and reasoning skills, as well as manipulate various python data types.
 It is an initial stage of my investigation into using computers to address Life Science issues, and hence marks my transition from Life Sciences to Computational Biology and Bioinformatics.
 
